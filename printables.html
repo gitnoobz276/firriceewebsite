@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Printables</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'League Spartan', sans-serif;
+      background: #f5f5f5;
+      text-align: center;
+    }
+
+    .topbar {
+      padding: 15px;
+      text-align: left;
+    }
+
+    .back-btn {
+      padding: 8px 15px;
+      border-radius: 20px;
+      border: none;
+      background: black;
+      color: white;
+      cursor: pointer;
+    }
+
+    h1 {
+      margin-top: 10px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+      width: 90%;
+      margin: 30px auto;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .label {
+      margin-top: 10px;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .note {
+      font-size: 13px;
+      margin-top: 5px;
+      color: gray;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 10px 20px;
+      border-radius: 20px;
+      border: none;
+      background: black;
+      color: white;
+      cursor: pointer;
+    }
+
+    /* MOBILE */
+    @media (max-width: 600px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .card {
+        padding: 12px;
+      }
+
+      .label {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="topbar">
+  <a href="index.html">
+    <button class="back-btn">← Back</button>
+  </a>
+</div>
+
+<h1>Printables</h1>
+
+<div class="grid">
+
+  <!-- Poster -->
+  <div class="card">
+    <img src="poster1.png">
+    <div class="label">Campaign Poster</div>
+    <div class="note">Print in landscape</div>
+    <a href="poster1.png" download="poster.png">
+      <button>Download</button>
+    </a>
+  </div>
+
+  <!-- Party Hat -->
+  <div class="card">
+    <img src="partyhat.png">
+    <div class="label">Party Hat</div>
+    <div class="note">Print in landscape</div>
+    <a href="partyhat.png" download="partyhat.png">
+      <button>Download</button>
+    </a>
+  </div>
+
+  <!-- Instructions -->
+  <div class="card">
+    <img src="instructions.png">
+    <div class="label">Instructions Sheet</div>
+    <div class="note">Print in landscape</div>
+    <a href="instructions.png" download="instructions.png">
+      <button>Download</button>
+    </a>
+  </div>
+
+</div>
+
+</body>
+</html>
